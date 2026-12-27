@@ -252,7 +252,7 @@ function App() {
             </article>
             <article>
               <span>2024</span>
-              <div><h3>Création de visuels percutants</h3><p>Certificat de formation · Orange Digital Center</p></div>
+              <div><h3>Création de visuels percutants avec Canva</h3><p>Certificat de formation · Orange Digital Center</p></div>
             </article>
           </div>
         </section>
