@@ -112,7 +112,7 @@ function App() {
             </p>
             <div className="hero-actions">
               <a className="button button-primary" href="#contact">
-                Parlons de votre projet <ArrowIcon />
+                Me contacter <ArrowIcon />
               </a>
               <a className="button button-quiet" href={cvUrl} target="_blank" rel="noopener noreferrer">
                 <DownloadIcon /> Télécharger mon CV
