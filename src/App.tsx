@@ -1,6 +1,7 @@
 import { useState } from 'react'
 
 const currentYear = new Date().getFullYear()
+const cvUrl = `${import.meta.env.BASE_URL}CV_Michel_Harrisson_Yvon.pdf`
 
 const experiences = [
   {
@@ -113,7 +114,7 @@ function App() {
               <a className="button button-primary" href="#contact">
                 Parlons de votre projet <ArrowIcon />
               </a>
-              <a className="button button-quiet" href="/CV_Michel_Harrisson_Yvon.pdf" download>
+              <a className="button button-quiet" href={cvUrl} download>
                 <DownloadIcon /> Télécharger mon CV
               </a>
             </div>
@@ -266,7 +267,7 @@ function App() {
             <div className="contact-links">
               <a className="contact-email" href="mailto:yvon14843@gmail.com">yvon14843@gmail.com <ArrowIcon /></a>
               <a href="tel:+261344707942">+261 34 47 079 42</a>
-              <a className="contact-download" href="/CV_Michel_Harrisson_Yvon.pdf" download><DownloadIcon /> Télécharger mon CV</a>
+              <a className="contact-download" href={cvUrl} download><DownloadIcon /> Télécharger mon CV</a>
             </div>
           </div>
           <footer className="section-wrap footer">
