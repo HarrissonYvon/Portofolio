@@ -114,7 +114,7 @@ function App() {
               <a className="button button-primary" href="#contact">
                 Parlons de votre projet <ArrowIcon />
               </a>
-              <a className="button button-quiet" href={cvUrl} download>
+              <a className="button button-quiet" href={cvUrl} target="_blank" rel="noopener noreferrer">
                 <DownloadIcon /> Télécharger mon CV
               </a>
             </div>
@@ -267,7 +267,7 @@ function App() {
             <div className="contact-links">
               <a className="contact-email" href="mailto:yvon14843@gmail.com">yvon14843@gmail.com <ArrowIcon /></a>
               <a href="tel:+261344707942">+261 34 47 079 42</a>
-              <a className="contact-download" href={cvUrl} download><DownloadIcon /> Télécharger mon CV</a>
+              <a className="contact-download" href={cvUrl} target="_blank" rel="noopener noreferrer"><DownloadIcon /> Télécharger mon CV</a>
             </div>
           </div>
           <footer className="section-wrap footer">
